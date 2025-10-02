@@ -2,7 +2,8 @@ body {
     margin: 0;
     padding: 0;
     font-family: Arial, sans-serif;
-    background: linear-gradient(135deg, #6a11cb, #2575fc);
+    background: #050045;background: #050045;
+background: linear-gradient(153deg, rgba(5, 0, 69, 1) 0%, rgba(9, 31, 121, 1) 29%, rgba(5, 172, 255, 1) 86%, rgba(5, 205, 255, 1) 97%);
     height: 100vh;
     display: flex;
     justify-content: center;
@@ -70,5 +71,5 @@ button {
 }
 
 button:hover {
-    background: #6a11cb
+    background: rgba(9, 31, 121)
 }
